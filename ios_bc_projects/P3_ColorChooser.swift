@@ -1,0 +1,36 @@
+//
+//  P3_ColorChooser.swift
+//  ios_bc_projects
+//
+//  Created by De'Andre on 11/6/26.
+//
+
+import Foundation
+import SwiftUI
+
+struct ColorChooser: View {
+    @Binding var selectedColor: Color
+    
+    var colors: [Color] = [.red, .orange, .yellow, .green, .blue, .purple, .brown]
+    let columns = [ GridItem(.adaptive(minimum: 50)) ]
+    
+    var body: some View {
+        LazyVGrid(columns: columns, spacing: 25) {
+            ForEach(colors, id: \.self) { color in
+                Button {
+                    selectedColor = color
+                } label: {
+                    color
+                        .frame(width: 50, height: 50)
+                        .clipShape(Circle())
+                        .overlay(                            Circle()
+                                .stroke(selectedColor == color ? Color.white : Color.clear, lineWidth: 3)
+                        )
+                }
+            }
+        }
+        .frame(maxWidth: .infinity)
+        .padding()
+        .background(Color.secondary.opacity(0.15), in: RoundedRectangle(cornerRadius: 16))
+    }
+}
