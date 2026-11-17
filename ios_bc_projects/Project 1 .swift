@@ -99,9 +99,9 @@ struct P1ContentView: View {
     }
 }
 
-//struct ContentView_Previews: PreviewProvider {
-  //  static var previews: some View {
-   //     P1ContentView()
-   // }
-//}
+struct ContentView_Previews: PreviewProvider {
+    static var previews: some View {
+        P1ContentView()
+    }
+}
 
