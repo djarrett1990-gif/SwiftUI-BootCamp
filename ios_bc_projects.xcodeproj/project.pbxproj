@@ -22,6 +22,8 @@
 		DABC76A6309C0420002FCA91 /* ios_bc_projectsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DABC76A5309C0420002FCA91 /* ios_bc_projectsApp.swift */; };
 		DABC76AA309C0421002FCA91 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DABC76A9309C0421002FCA91 /* Assets.xcassets */; };
 		DABC76AD309C0421002FCA91 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DABC76AC309C0421002FCA91 /* Preview Assets.xcassets */; };
+		DABDD5A230BD2EC900080335 /* project4_Trivvey.swift in Sources */ = {isa = PBXBuildFile; fileRef = DABDD5A130BD2EC900080335 /* project4_Trivvey.swift */; };
+		DABDD5A430BD442F00080335 /* questions.json in Resources */ = {isa = PBXBuildFile; fileRef = DABDD5A330BD442F00080335 /* questions.json */; };
 		DAF668B4309C0D86008F9BAB /* Project 1 .swift in Sources */ = {isa = PBXBuildFile; fileRef = DAF668B3309C0D86008F9BAB /* Project 1 .swift */; };
 /* End PBXBuildFile section */
 
@@ -31,7 +33,7 @@
 		DA58FFC330A3E14500220F6D /* Meeting7.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Meeting7.swift; sourceTree = "<group>"; };
 		DA71451130A192D800B6AFAC /* Meeting5.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Meeting5.swift; sourceTree = "<group>"; };
 		DA80D6C9309D9D0D0021C1FB /* P3_Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = P3_Models.swift; sourceTree = "<group>"; };
-		DA80D6CB309D9DA20021C1FB /* P3_ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = P3_ContentView.swift; sourceTree = "<group>"; };
+		DA80D6CB309D9DA20021C1FB /* P3_ContentView.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = P3_ContentView.swift; sourceTree = "<group>"; };
 		DA85C9E7309C16FA00010303 /* Meeting2 .swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Meeting2 .swift"; sourceTree = "<group>"; };
 		DA85C9E9309C388600010303 /* PostView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostView.swift; sourceTree = "<group>"; };
 		DA85C9EB309C3FD600010303 /* Project 2 .swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Project 2 .swift"; sourceTree = "<group>"; };
@@ -43,6 +45,8 @@
 		DABC76A9309C0421002FCA91 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		DABC76AC309C0421002FCA91 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		DABC76AE309C0421002FCA91 /* ios_bc_projects.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ios_bc_projects.entitlements; sourceTree = "<group>"; };
+		DABDD5A130BD2EC900080335 /* project4_Trivvey.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = project4_Trivvey.swift; sourceTree = "<group>"; };
+		DABDD5A330BD442F00080335 /* questions.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = questions.json; sourceTree = "<group>"; };
 		DAF668B3309C0D86008F9BAB /* Project 1 .swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Project 1 .swift"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -77,6 +81,8 @@
 			isa = PBXGroup;
 			children = (
 				DABC76A5309C0420002FCA91 /* ios_bc_projectsApp.swift */,
+				DABDD5A130BD2EC900080335 /* project4_Trivvey.swift */,
+				DABDD5A330BD442F00080335 /* questions.json */,
 				DAF668B3309C0D86008F9BAB /* Project 1 .swift */,
 				DA85C9E7309C16FA00010303 /* Meeting2 .swift */,
 				DA85C9E9309C388600010303 /* PostView.swift */,
@@ -163,6 +169,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				DABDD5A430BD442F00080335 /* questions.json in Resources */,
 				DABC76AD309C0421002FCA91 /* Preview Assets.xcassets in Resources */,
 				DABC76AA309C0421002FCA91 /* Assets.xcassets in Resources */,
 			);
@@ -186,6 +193,7 @@
 				DABC76A6309C0420002FCA91 /* ios_bc_projectsApp.swift in Sources */,
 				DA80D6CA309D9D0D0021C1FB /* P3_Models.swift in Sources */,
 				DA8A0DAD30A13E3E001E6649 /* Meeting4.swift in Sources */,
+				DABDD5A230BD2EC900080335 /* project4_Trivvey.swift in Sources */,
 				DA85C9EC309C3FD600010303 /* Project 2 .swift in Sources */,
 				DA4C7391309E2503003C387D /* P3_ColorChooser.swift in Sources */,
 				DA80D6CC309D9DA20021C1FB /* P3_ContentView.swift in Sources */,

@@ -8,7 +8,7 @@
 import Foundation
 import SwiftUI
 
-struct ContentView: View {
+struct Meeting7: View {
     @State var words: [String]? = nil
     
     var body: some View {
@@ -19,8 +19,7 @@ struct ContentView: View {
                     await getWords()
                 }
             }
-            
-            Section {
+        Section {
                 if let words = words {
                     ForEach(words, id: \.self) { word in
                         Text(word)
@@ -45,8 +44,14 @@ class WordService {
         // Use URLSession and JSONDecoder to make a GET request
         let url = URL(string: "https://random-word-api.herokuapp.com/word?number=10")!
         let (data, _) = try await URLSession.shared.data(from: url)
-        var info = try JSONDecoder().decode([String].self, from: data)
+        var result = try JSONDecoder().decode([String].self, from: data)
         
-        return info 
+        return result
+    }
+}
+
+struct Meeting7_Preview: PreviewProvider{
+    static var previews: some View{
+        Meeting7()
     }
 }

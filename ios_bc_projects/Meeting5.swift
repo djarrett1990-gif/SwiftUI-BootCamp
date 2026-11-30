@@ -97,7 +97,7 @@ struct Order: Codable{
 func decode() {
     let jsonData = json.data(using: .utf8)!
     
-    // Decode the JSON data
+    // Decode the JSON
     let decoder = JSONDecoder()
     let order = try! decoder.decode(Order.self, from: jsonData)
     // Print the decoded object
